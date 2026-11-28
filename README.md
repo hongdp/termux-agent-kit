@@ -18,6 +18,9 @@ English | [简体中文](README.zh-CN.md)
 
 ---
 
+> [!TIP]
+> **Want taps instead of commands?** [agent-kit-app](https://github.com/hongdp/agent-kit-app) is our Android app that packs this whole guide into one APK — one-tap agent installs, notification adb pairing with auto-reconnect, and background remote control. [Download the latest APK](https://github.com/hongdp/agent-kit-app/releases/latest) · [More details](#option-1-android-app)
+
 ## Contents
 
 - [Demo](#demo)
@@ -68,13 +71,19 @@ Each one found the store, picked a drink, set the options, reached the checkout 
 ## Requirements
 
 - An Android phone with a 64-bit ARM processor (`aarch64`)
-- [Termux](https://github.com/termux/termux-app/releases) and [Termux:API](https://github.com/termux/termux-api/releases), both from the same source
+- [Termux](https://github.com/termux/termux-app/releases) and [Termux:API](https://github.com/termux/termux-api/releases), both from the same source (not needed if you use [agent-kit-app](https://github.com/hongdp/agent-kit-app))
 - Wi-Fi, for Wireless debugging
 - An account for the agent you use: a Claude subscription or a Google account
 
 No root and no computer.
 
 ## Quick start
+
+### Option 1: Android app
+
+**The same thing as an app: taps instead of commands.** [agent-kit-app](https://github.com/hongdp/agent-kit-app) is our own Android app that packs this whole guide into one install. Open it and the first screen does the work: one button installs each agent, signing in is a page in the app, adb pairs from a notification and reconnects by itself, and remote control stays on in the background and restarts when it drops, so the agent on your phone stays reachable from the Claude app or the web. Clipboard and notification commands are built in, with no Termux:API to install. It installs next to Termux, can import the setup you already have there, and still has the terminal inside for when you want one. Get the APK from its [releases page](https://github.com/hongdp/agent-kit-app/releases/latest).
+
+### Option 2: Manual setup in Termux
 
 The short version. [docs/setup.md](docs/setup.md) has every step with a check after each one.
 
@@ -160,8 +169,6 @@ docs/media/             Demo GIF used in this README
 ```
 
 ## Related projects
-
-**The same thing as an app: taps instead of commands.** [agent-kit-app](https://github.com/hongdp/agent-kit-app) is our own Android app that packs this whole guide into one install. Open it and the first screen does the work: one button installs each agent, signing in is a page in the app, adb pairs from a notification and reconnects by itself, and remote control stays on in the background and restarts when it drops, so the agent on your phone stays reachable from the Claude app or the web. Clipboard and notification commands are built in, with no Termux:API to install. It installs next to Termux, can import the setup you already have there, and still has the terminal inside for when you want one. Get the APK from its [releases page](https://github.com/hongdp/agent-kit-app/releases/latest).
 
 Other people are working on the same idea from different angles. If this repo doesn't fit your setup, one of these may:
 

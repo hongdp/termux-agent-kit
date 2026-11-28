@@ -18,6 +18,9 @@ Claude Code 和 Antigravity CLI，跑在 Termux 里。不用 root，不用 proot
 
 ---
 
+> [!TIP]
+> **想点按钮而不是敲命令？** [agent-kit-app](https://github.com/hongdp/agent-kit-app) 是我们自己做的安卓 App，把这整份指南打包进一个 APK：一键安装 agent、通知栏配对并自动重连 adb、后台常驻 remote control。[下载最新 APK](https://github.com/hongdp/agent-kit-app/releases/latest) · [查看详情](#方式一安装安卓-app)
+
 ## 目录
 
 - [演示](#演示)
@@ -68,13 +71,19 @@ Termux 很多年前就能做这类事，但在手机上敲命令行实在太难�
 ## 环境要求
 
 - 64 位 ARM 处理器（`aarch64`）的安卓手机
-- [Termux](https://github.com/termux/termux-app/releases) 和 [Termux:API](https://github.com/termux/termux-api/releases)，两者要来自同一个来源
+- [Termux](https://github.com/termux/termux-app/releases) 和 [Termux:API](https://github.com/termux/termux-api/releases)，两者要来自同一个来源（如果使用 [agent-kit-app](https://github.com/hongdp/agent-kit-app) 则不需要）
 - Wi-Fi，无线调试需要
 - 你要用的 agent 的账号：Claude 订阅或 Google 账号
 
 不需要 root，也不需要电脑。
 
 ## 快速上手
+
+### 方式一：安装安卓 App
+
+**同一件事的 App 版：点按钮，不用敲命令。** [agent-kit-app](https://github.com/hongdp/agent-kit-app) 是我们自己做的安卓 App，把这整份指南装了进去。打开它，第一屏就把事情办完：每个 agent 一个按钮安装，登录在 App 里的页面完成，adb 在通知里输入配对码、之后自动重连，remote control 在后台一直开着、断了自己重启，手机上的 agent 随时能从 Claude App 或网页接上。剪贴板、通知这些命令是内置的，不用再装 Termux:API。它和 Termux 并存安装，可以把你在 Termux 里已有的环境导入过来，想用终端时终端也还在里面。APK 在它的 [releases 页面](https://github.com/hongdp/agent-kit-app/releases/latest)下载。
+
+### 方式二：在 Termux 里手动配置
 
 下面是精简版。[docs/setup.zh-CN.md](docs/setup.zh-CN.md) 里有完整步骤，每一步后面都有检查。
 
@@ -161,8 +170,6 @@ docs/media/             本页用到的演示 GIF
 ```
 
 ## 相关项目
-
-**同一件事的 App 版：点按钮，不用敲命令。** [agent-kit-app](https://github.com/hongdp/agent-kit-app) 是我们自己做的安卓 App，把这整份指南装了进去。打开它，第一屏就把事情办完：每个 agent 一个按钮安装，登录在 App 里的页面完成，adb 在通知里输入配对码、之后自动重连，remote control 在后台一直开着、断了自己重启，手机上的 agent 随时能从 Claude App 或网页接上。剪贴板、通知这些命令是内置的，不用再装 Termux:API。它和 Termux 并存安装，可以把你在 Termux 里已有的环境导入过来，想用终端时终端也还在里面。APK 在它的 [releases 页面](https://github.com/hongdp/agent-kit-app/releases/latest)下载。
 
 还有其他人在从不同角度做同一件事。如果本仓库不适合你的环境，可以看看这些：
 
